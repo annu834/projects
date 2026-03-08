@@ -1,0 +1,3 @@
+#for testing configuration
+server:
+  port: 8081
